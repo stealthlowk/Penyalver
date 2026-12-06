@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PENYALVER — Desarrollo Web & Vibe Coding</title>
+  <meta name="description" content="Desarrollo Web & Vibe Coding · creo páginas web rápidas, modernas y listas para vender." />
+
+  <!-- Google Fonts: JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            mono: ['JetBrains Mono', 'monospace'],
+            sans: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            pureBlack: '#050505',
+            carbon: '#0A0A0B',
+            lineDark: '#141416',
+            borderDark: '#18181B',
+            bone: '#F5F2EB',
+            navy: {
+              deep: '#0A1628',
+              subtle: '#11223D',
+              border: '#1E3A63',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #050505;
+      color: #F5F2EB;
+    }
+
+    ::selection {
+      background-color: #132A4A;
+      color: #FFFFFF;
+    }
+  </style>
+</head>
+<body class="bg-pureBlack text-bone font-mono antialiased min-h-screen flex flex-col justify-between overflow-x-hidden">
+
+  <!-- CABECERA CENTRADA ESTILO COMANDA -->
+  <header class="w-full bg-pureBlack border-b border-lineDark pt-12 pb-10 px-4 sm:px-6 text-center">
+    <div class="max-w-3xl mx-auto flex flex-col items-center justify-center">
+      <!-- Título centrado con barra vertical sólida blanca/hueso -->
+      <div class="inline-flex items-center justify-center gap-3.5">
+        <span class="w-[4px] h-[28px] bg-bone block shrink-0" aria-hidden="true"></span>
+        <h1 class="font-mono font-bold text-xl sm:text-2xl tracking-[0.28em] text-white uppercase leading-none pl-[0.28em]">
+          PENYALVER
+        </h1>
+      </div>
+
+      <!-- Subtítulo centrado en una sola línea limpia -->
+      <p class="font-mono text-xs sm:text-[13px] text-[#9CA3AF] mt-4 leading-relaxed tracking-wide">
+        Desarrollo Web &amp; Vibe Coding &middot; creo páginas web rápidas, modernas y listas para vender
+      </p>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="w-full max-w-3xl mx-auto px-4 sm:px-6 py-10 sm:py-14 flex-1 flex flex-col justify-center space-y-11">
+
+    <!-- BLOQUE 01 · SERVICIOS -->
+    <section aria-labelledby="servicios-heading" class="space-y-4">
+      <div class="flex items-center gap-2.5">
+        <h2 id="servicios-heading" class="font-mono text-xs font-semibold tracking-[0.22em] text-white uppercase">
+          01 <span class="text-gray-500 mx-1">&middot;</span> <span class="text-gray-300 font-normal">SERVICIOS</span>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+        <!-- Tarjeta 1 -->
+        <div class="bg-carbon border border-borderDark hover:border-navy-border hover:bg-navy-deep/40 rounded-lg p-5 transition-colors duration-200 flex flex-col justify-between">
+          <div>
+            <h3 class="font-mono font-bold text-xs tracking-[0.14em] text-white uppercase mb-2.5">
+              LANDING PAGES &amp; WEBS
+            </h3>
+            <p class="font-mono text-xs text-gray-400 leading-relaxed">
+              Sitios de alto impacto visual, rápidos y optimizados para convertir visitas en clientes.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-borderDark/70 flex items-center justify-between text-[11px] text-gray-500">
+            <span>A medida</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-navy-border"></span>
+          </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="bg-carbon border border-borderDark hover:border-navy-border hover:bg-navy-deep/40 rounded-lg p-5 transition-colors duration-200 flex flex-col justify-between">
+          <div>
+            <h3 class="font-mono font-bold text-xs tracking-[0.14em] text-white uppercase mb-2.5">
+              VIBE CODING &amp; DISEÑO
+            </h3>
+            <p class="font-mono text-xs text-gray-400 leading-relaxed">
+              Desarrollo ágil, interfaces a medida y estética moderna adaptada a la identidad de tu negocio.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-borderDark/70 flex items-center justify-between text-[11px] text-gray-500">
+            <span>UI / UX</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-navy-border"></span>
+          </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="bg-carbon border border-borderDark hover:border-navy-border hover:bg-navy-deep/40 rounded-lg p-5 transition-colors duration-200 flex flex-col justify-between">
+          <div>
+            <h3 class="font-mono font-bold text-xs tracking-[0.14em] text-white uppercase mb-2.5">
+              MULTISEDE &amp; WHATSAPP
+            </h3>
+            <p class="font-mono text-xs text-gray-400 leading-relaxed">
+              Integración directa con mapas, horarios y botones de pedido o contacto por WhatsApp.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-borderDark/70 flex items-center justify-between text-[11px] text-gray-500">
+            <span>Conversión</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-navy-border"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOQUE 02 · CONTACTO DIRECTO -->
+    <section aria-labelledby="contacto-heading" class="space-y-4">
+      <div class="flex items-center gap-2.5">
+        <h2 id="contacto-heading" class="font-mono text-xs font-semibold tracking-[0.22em] text-white uppercase">
+          02 <span class="text-gray-500 mx-1">&middot;</span> <span class="text-gray-300 font-normal">CONTACTO DIRECTO</span>
+        </h2>
+      </div>
+
+      <!-- Contenedor estilo formulario de referencia -->
+      <div class="bg-carbon border border-borderDark rounded-lg p-4 sm:p-5 space-y-3">
+
+        <!-- Botón Principal estilo DELIVERY (Hueso/Blanco sobre Negro) -->
+        <a
+          href="https://wa.me/584242716696?text=Hola%20Penyalver%2C%20vi%20una%20web%20que%20hiciste%20y%20me%20gustar%C3%ADa%20cotizar%20una%20p%C3%A1gina."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full flex items-center justify-center gap-2.5 bg-bone hover:bg-white text-pureBlack font-mono font-bold text-xs sm:text-[13px] tracking-[0.16em] uppercase px-5 py-4 rounded-md transition-colors duration-150"
+        >
+          <span>ESCRIBIR POR WHATSAPP &middot; 0424-2716696</span>
+        </a>
+
+        <!-- Botones secundarios oscuros en paralelo -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <!-- Copiar teléfono -->
+          <button
+            type="button"
+            onclick="copyValue('04242716696', 'Teléfono copiado: 0424-2716696', this)"
+            class="w-full flex items-center justify-center bg-carbon hover:bg-navy-deep/60 border border-borderDark hover:border-navy-border text-bone/90 hover:text-white font-mono text-[11px] sm:text-xs tracking-[0.12em] uppercase px-4 py-3.5 rounded-md transition-colors duration-150 cursor-pointer"
+          >
+            COPIAR TELÉFONO &middot; 0424-2716696
+          </button>
+
+          <!-- Correo (copia con un clic y ofrece enlace directo) -->
+          <div class="flex items-stretch gap-1.5">
+            <a
+              href="mailto:jspenyalver@gmail.com?subject=Cotizaci%C3%B3n%20P%C3%A1gina%20Web%20-%20Penyalver"
+              class="flex-1 flex items-center justify-center bg-carbon hover:bg-navy-deep/60 border border-borderDark hover:border-navy-border text-bone/90 hover:text-white font-mono text-[11px] sm:text-xs tracking-[0.08em] uppercase px-3 py-3.5 rounded-md transition-colors duration-150 truncate"
+              title="Enviar correo a jspenyalver@gmail.com"
+            >
+              CORREO &middot; JSPENYALVER@GMAIL.COM
+            </a>
+            <button
+              type="button"
+              onclick="copyValue('jspenyalver@gmail.com', 'Correo copiado: jspenyalver@gmail.com', this)"
+              class="px-3 bg-carbon hover:bg-navy-deep/60 border border-borderDark hover:border-navy-border text-gray-400 hover:text-white font-mono text-[11px] rounded-md transition-colors duration-150 cursor-pointer shrink-0"
+              title="Copiar correo"
+              aria-label="Copiar correo"
+            >
+              COPIAR
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA MINIMALISTA -->
+  <footer class="w-full bg-pureBlack border-t border-lineDark py-6 px-4 text-center">
+    <p class="font-mono text-[11px] tracking-[0.22em] text-gray-500 uppercase">
+      DESARROLLADO POR PENYALVER &middot; VIBE CODING &amp; DESARROLLO WEB
+    </p>
+  </footer>
+
+  <!-- Notificación sutil (Toast) -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-navy-deep border border-navy-border text-bone font-mono text-xs tracking-wide px-4 py-2.5 rounded-md shadow-2xl opacity-0 pointer-events-none transition-all duration-200 translate-y-2 z-50"
+  >
+    Copiado
+  </div>
+
+  <script>
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-2');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(window.__toastTimeout);
+      window.__toastTimeout = setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', 'translate-y-2');
+      }, 2200);
+    }
+
+    function copyValue(text, feedbackMessage, buttonEl) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+
+      try {
+        document.execCommand('copy');
+        showToast(feedbackMessage);
+        if (buttonEl) {
+          const originalText = buttonEl.textContent;
+          buttonEl.textContent = '✓ COPIADO';
+          setTimeout(() => {
+            buttonEl.textContent = originalText;
+          }, 1600);
+        }
+      } catch (e) {
+        showToast('No se pudo copiar');
+      } finally {
+        document.body.removeChild(textarea);
+      }
+    }
+  </script>
+</body>
+</html>
